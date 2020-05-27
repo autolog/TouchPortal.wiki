@@ -7,11 +7,11 @@ There are currently no Indigo actions available within the Touch Portal plugin.
 Touch Portal Actions are a key component of making use of the Touch Portal 
 software to control Indigo.
 
+![Device Turn On](images/img_touch_portal_plugin_actions.png)
+
 ##### Device - Turn On
 To create a button within Touch Portal to turn on an Indigo device, you 
 would select the Touch Portal Action "Device - Turn On" action.
-
-![Device Turn On](/images/img_device_turn_on.png)
 
 ##### Device - Turn Off
 To create a button within Touch Portal to turn off an Indigo device, you 
