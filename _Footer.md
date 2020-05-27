@@ -1,1 +1,1 @@
-bar
+This is the footer.
