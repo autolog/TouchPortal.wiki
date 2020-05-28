@@ -7,7 +7,7 @@
 [faqs](https://github.com/autolog/TouchPortal/wiki/faqs)  
 [feature requests](https://github.com/autolog/TouchPortal/wiki/feature_requests)  
 [forum](https://github.com/autolog/TouchPortal/wiki/forum)  
-[instalation](https://github.com/autolog/TouchPortal/wiki/installation)  
+[installation](https://github.com/autolog/TouchPortal/wiki/installation)  
 [menu items](https://github.com/autolog/TouchPortal/wiki/menu_items)  
 [privacy](https://github.com/autolog/TouchPortal/wiki/privacy)  
 [requirements](https://github.com/autolog/TouchPortal/wiki/requirements)  
