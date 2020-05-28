@@ -1,0 +1,26 @@
+### Understanding Touch Portal
+
+The purpose of this page is to provide some explanation as a supplement to 
+the Touch Portal documentation in order to understand how Touch Portal works. 
+The important thing to understand at the outset is that Touch Portal was 
+not designed to function quite in the way that we are using it in the plugin 
+-- although to be fair, that statement is becoming less correct over time. 
+Touch Portal was initially designed to be used to construct "second screens" 
+(or perhaps a software-based alternative to an [Elgato Stream Deck](https://www.elgato.com/en/gaming/stream-deck) 
+in order to be able to more easily control computers and their software. As a
+simple example, imagine you are creating creating YouTube content and you have 
+a setup with multiple cameras. You could create a page with two buttons--one 
+for each camera--making it easy to switch between the two. Another example would 
+be to assign a button to simulate a keypress combination to activate a software 
+function. 
+
+#### Edit Touch Button
+- On Press  
+  "On Press" instructions are processed when a Touch Portal button is pressed. 
+- On Event  
+  "On Event" instructions are processed when something else happens.
+- On Hold  
+  "On Hold" instructions are processed when a Touch Portal button is pressed 
+  and held.
+  
+#### Global States
