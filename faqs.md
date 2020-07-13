@@ -1,1 +1,10 @@
-Coming soon
+#### Can I reload the Indigo Plugin in Touch Portal Desktop by stopping and restarting the plugin in Touch Portal Settings?
+  Unfortunately, no. 
+  
+  Touch Portal loads plugins when Touch Portal Desktop is first launched. 
+  If you stop a plugin in Touch Portal Desktop, the software is essentially 
+  just shutting off communication channels. Restarting the plugin re-enables 
+  communication with the plugin already in memory.
+  
+  To update the Indigo Plugin for Touch Portal Desktop, it is necessary to 
+  exit and relaunch the Touch Portal Desktop software.

@@ -3,6 +3,7 @@ you can do within the software.
 
 ## Indigo Actions
 There are currently no Indigo actions available within the Touch Portal plugin.
+
 ## Touch Portal Actions
 Touch Portal Actions are a key component of making use of the Touch Portal 
 software to control Indigo.
