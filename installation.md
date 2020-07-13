@@ -1,7 +1,7 @@
 It is important to understand the structure of how the Touch Portal Plugin works
 with the Touch Portal ecosystem.  There are five elements required.
 
-1. *Touch Portal Desktop (or TPD)* - This is software that is installed on a 
+1. ***Touch Portal Desktop (or TPD)*** - This is software that is installed on a 
 desktop/laptop machine.
 
 1. ***Touch Portal Mobile (or TPM)*** - This is software that is installed on an iOS
@@ -18,4 +18,3 @@ Indigo Plugin Store.
 
 To install, check out the [download](https://github.com/autolog/TouchPortal/wiki/download) page for more information.
 **Note: the Touch Portal plugin requires Indigo version 7.x.**
-

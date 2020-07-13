@@ -1,8 +1,27 @@
 Both Indigo and Touch Portal use the term Actions to refer to things 
-you can do within the software.
+you can do within the software. Below you will find descriptions of the most
+common versions of both. One important thing to understand as you read on is
+that there are two types of state values in Touch Portal--custom states and 
+plugin states. Custom states are those states that you create through the 
+Touch Portal Desktop (TPD) software. Touch Portal plugin states are states 
+that are created by the Touch Portal Plugin for Indigo. These states are used
+by the plugin to track things like the on/off state of Indigo devices or the
+color value for a multi-colored light.
 
 ## Indigo Actions
-There are currently no Indigo actions available within the Touch Portal plugin.
+##### Update Touch Portal Custom State - Boolean
+To update a Touch Portal Custom State with a boolean value, select this Indigo
+Action item. To properly configure the device, select the Touch Portal Custom
+State to update and set the value to either True or False.
+
+##### Update Touch Portal Custom State - Text
+To update a Touch Portal Custom State with a text value, select this Indigo
+Action item. To properly configure the device, select the Touch Portal Custom
+State to update and enter the test you would like to store in the Touch Portal
+Custom State. 
+
+##### Refresh Touch Portal Plugin States
+
 
 ## Touch Portal Actions
 Touch Portal Actions are a key component of making use of the Touch Portal 
