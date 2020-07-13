@@ -26,7 +26,7 @@ Custom State.
 Touch Portal Actions are a key component of making use of the Touch Portal 
 software to control Indigo.
 
-![Device Turn On](images/img_touch_portal_plugin_actions.png)
+![Touch Portal Plugin Actions](images/img_touch_portal_plugin_actions.png)
 
 ##### Device - Turn On
 To create a button within Touch Portal to turn on an Indigo device, you 
@@ -83,3 +83,5 @@ variable to False, you would select the Touch Portal Action
 To create a button within Touch Portal to toggle the value of an 
 Indigo variable between to values, you would select the Touch Portal 
 Action "Variable - Set False" action.
+
+See also [Touch Portal Events](https://github.com/autolog/TouchPortal/wiki/events).
