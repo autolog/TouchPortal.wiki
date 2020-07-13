@@ -22,7 +22,6 @@ Custom State.
 
 ##### Refresh Touch Portal Plugin States
 
-
 ## Touch Portal Actions
 Touch Portal Actions are a key component of making use of the Touch Portal 
 software to control Indigo.
@@ -45,6 +44,10 @@ would select the Touch Portal Action "Device - Toggle" action.
 To create a button within Touch Portal to set the brightness level of an Indigo device, you 
 would select the Touch Portal Action "Device - Set Brightness" action.
 
+##### Device - Set Brightness
+To create a button within Touch Portal to set the brightness of an Indigo device, you 
+would select the Touch Portal Action "Device - Set Brightness" action.
+
 ##### Device - Brighten
 To create a button within Touch Portal to increase the brightness of an Indigo device, you 
 would select the Touch Portal Action "Device - Brighten" action.
@@ -53,12 +56,30 @@ would select the Touch Portal Action "Device - Brighten" action.
 To create a button within Touch Portal to decrease the brightness of an Indigo device, you 
 would select the Touch Portal Action "Device - Dim" action.
 
+##### Device - Set Colour
+To create a button within Touch Portal to set the colour of an Indigo device, you 
+would select the Touch Portal Action "Action Group - Set Colour" action.
+
 ##### Action Group - Run
 To create a button within Touch Portal to run an Indigo action, you 
 would select the Touch Portal Action "Action Group - Run" action.
 
 ##### Variable - Set Value
-To create a button within Touch Portal to set the value of an Indigo variable, you 
-would select the Touch Portal Action "Variable - Set Value" action.
+To create a button within Touch Portal to set the value of an Indigo 
+variable, you would select the Touch Portal Action "Variable - Set 
+Value" action.
 
+##### Variable - Set True
+To create a button within Touch Portal to set the value of an Indigo 
+variable to True, you would select the Touch Portal Action 
+"Variable - Set True" action.
 
+##### Variable - Set False
+To create a button within Touch Portal to set the value of an Indigo 
+variable to False, you would select the Touch Portal Action 
+"Variable - Set False" action.
+
+##### Variable - Set Toggle
+To create a button within Touch Portal to toggle the value of an 
+Indigo variable between to values, you would select the Touch Portal 
+Action "Variable - Set False" action.
