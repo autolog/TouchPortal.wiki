@@ -10,15 +10,15 @@ color value for a multi-colored light.
 
 ## Indigo Actions
 ##### Update Touch Portal Custom State - Boolean
-To update a Touch Portal Custom State with a boolean value, select this Indigo
-Action item. To properly configure the device, select the Touch Portal Custom
-State to update and set the value to either True or False.
+  To update a Touch Portal Custom State with a boolean value, select this Indigo
+  Action item. To properly configure the device, select the Touch Portal Custom
+  State to update and set the value to either True or False.
 
 ##### Update Touch Portal Custom State - Text
-To update a Touch Portal Custom State with a text value, select this Indigo
-Action item. To properly configure the device, select the Touch Portal Custom
-State to update and enter the test you would like to store in the Touch Portal
-Custom State. 
+  To update a Touch Portal Custom State with a text value, select this Indigo
+  Action item. To properly configure the device, select the Touch Portal Custom
+  State to update and enter the test you would like to store in the Touch Portal
+  Custom State. 
 
 ##### Refresh Touch Portal Plugin States
 
