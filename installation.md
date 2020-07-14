@@ -58,6 +58,15 @@ couple different actions.
      to the server machine.
   1. Exit and relaunch the Touch Portal Desktop software.  This is required
      in order to load the newest version of the Indigo Plugin for Touch
-     Portal. ***IMPORTANT*** - simply stopping and restarting the Indigo
+     Portal. 
+     
+     ***IMPORTANT*** - simply stopping and restarting the Indigo
      Plugin in Touch Portal will not load the latest update. You must
      exit and relaunch Touch Portal for the changes to take effect.
+
+To see if you have all elements of the system updated, you can check
+the version column for your Touch Portal Handler device. If the Indigo
+plugin and the Touch Portal plugin are out of sync, the version value
+will look like this: `61-60` and if the two versions are aligned, it 
+will look like this: `61`.  There are also helpful messages printed to
+the Indigo Events log to alert you when the versions are out of sync.
