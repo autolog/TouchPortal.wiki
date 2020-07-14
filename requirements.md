@@ -6,5 +6,6 @@ plugin's operation.
 
 | Resource | Version |
 |:---:|---|
-| Indigo   | The plugin requires Indigo 7. It is not compatible with prior versions of Indigo. |
+| Indigo   | The plugin requires Indigo 7.x. It is not compatible with prior versions of Indigo. |
 | Touch Portal   | The plugin requires the Touch Portal software to be installed in a location that can communicate directly with Indigo. In addition, the Touch Portal software requires a "Pro" license in order to make use of Touch Portal plugins. |
+| Touch Portal Handler Device   | The plugin requires at least one Touch Portal Handler device be created to provide communication between Indigo and Touch Portal. |
