@@ -3,7 +3,6 @@
 [bug reports](https://github.com/autolog/TouchPortal/wiki/bug_reports)  
 [configuration](https://github.com/autolog/TouchPortal/wiki/configuration)  
 [devices](https://github.com/autolog/TouchPortal/wiki/devices)  
-[download](https://github.com/autolog/TouchPortal/wiki/download)  
 [events](https://github.com/autolog/TouchPortal/wiki/events)  
 [faqs](https://github.com/autolog/TouchPortal/wiki/faqs)  
 [feature requests](https://github.com/autolog/TouchPortal/wiki/feature_requests)  
