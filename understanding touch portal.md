@@ -16,26 +16,26 @@ between the two. Another example would be to assign a button to
 simulate a keypress combination to activate a software function. 
 
 ##### Edit Touch Button
-- On Press  
-  "On Press" instructions are processed when a Touch Portal button is 
-  pressed. 
-- On Event  
-  "On Event" instructions are processed when something else happens.
-- On Hold  
-  "On Hold" instructions are processed when a Touch Portal button is 
-  pressed and held.
+  - On Press  
+    "On Press" instructions are processed when a Touch Portal button is 
+    pressed. 
+  - On Event  
+    "On Event" instructions are processed when something else happens.
+  - On Hold  
+    "On Hold" instructions are processed when a Touch Portal button is 
+    pressed and held.
   
 ##### Custom States
-Users of Touch Portal can create what are called custom states (like 
-Indigo variables) to store information. These states can then be used
-as criteria for logic embedded in Touch Portal buttons. These states are
-available globally within Touch Portal and each one's name must be
-unique. Users can also update the values of custom states from within
-Indigo by using a Touch Portal plugin Action.
+  Users of Touch Portal can create what are called custom states (like 
+  Indigo variables) to store information. These states can then be used
+  as criteria for logic embedded in Touch Portal buttons. These states are
+  available globally within Touch Portal and each one's name must be
+  unique. Users can also update the values of custom states from within
+  Indigo by using a Touch Portal plugin Action.
 
 ##### Plugin States
-Touch Portal also supports plugin states. These are states unique to
-our plugin and are used to store information on things like the status
-of controls. For example, you might have a button to represent a lamp
-and we use a state to store the on state of the lamp in Touch Portal.
-Users can not affect the value of plugin states directly.
+  Touch Portal also supports plugin states. These are states unique to
+  our plugin and are used to store information on things like the status
+  of controls. For example, you might have a button to represent a lamp
+  and we use a state to store the on state of the lamp in Touch Portal.
+  Users can not affect the value of plugin states directly.
