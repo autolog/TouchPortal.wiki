@@ -1,5 +1,5 @@
 It is important to understand the structure of how the Touch Portal Plugin works
-with the Touch Portal ecosystem.  There are five elements required.
+with the Touch Portal ecosystem.  There are six elements required.
 
 1. ***Touch Portal Desktop (or TPD)*** - This is software that is installed on a 
 desktop/laptop machine.
@@ -15,6 +15,10 @@ for communication and control. This plugin is created automatically.
 
 1. ***Touch Portal Plugin for Indigo*** - this is the plugin available from the 
 Indigo Plugin Store.
+
+1. ***Touch Portal Handler Device*** - this is the main device within
+Indigo that provides communication between Indigo and the Touch Portal
+software.  ***At least one Touch Portal Handler Device is required.***
 
 **Note: the Touch Portal plugin requires Indigo version 7.x.**
 
