@@ -1,7 +1,8 @@
 There are elements within Touch Portal called 'Events' that can 
 cause things to happen when something happens. You use these in 
 the Touch Portal Desktop (TPD) software for individual buttons and 
-build them on the Events tab.
+build them on the Events tab. These are not to be confused with Indigo
+Events used in Indigo Triggers.
 
 ![Touch Portal Plugin Actions](images/img_touch_portal_plugin_actions.png)
 
@@ -20,3 +21,7 @@ are also many other events available in Touch Portal and more are being
 added all the time.
 
 See also [Touch Portal Actions](https://github.com/autolog/TouchPortal/wiki/actions).
+
+##### Indigo Events
+  Information on Touch Portal Plugin Events for Indigo can be found on
+  the [Triggers](https://github.com/autolog/TouchPortal/wiki/triggers) page.
