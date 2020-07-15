@@ -64,7 +64,7 @@ couple different actions.
      in order to load the newest version of the Indigo Plugin for Touch
      Portal. 
      
-     ***IMPORTANT*** - simply stopping and restarting the Indigo
+     ***IMPORTANT!*** - simply stopping and restarting the Indigo
      Plugin in Touch Portal will not load the latest update. You must
      exit and relaunch Touch Portal for the changes to take effect.
 
