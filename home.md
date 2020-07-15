@@ -7,6 +7,6 @@ software service. It provides a bridge that makes it possible to control
 aspects of Indigo via Touch Portal pages. For example, with the plugin, you 
 can turn Indigo relay devices on and off by pressing a Touch Portal button.
 
-<img style="float: right;" src="images/img_important.png"/>
+<img style="float: left;" src="images/img_important.png"/>
 Please note that the Touch Portal Plugin is currently in the 
 beta stage. It is likely that some functions of the plugin will change.
