@@ -6,7 +6,7 @@ plugin states. Custom states are those states that you create through the
 Touch Portal Desktop (TPD) software. Touch Portal Plugin states are states 
 that are created by the Touch Portal Plugin for Indigo. These states are used
 by the plugin to track things like the on/off state of Indigo devices or the
-color value for a multi-colored light.
+colour value for a multi-coloured light.
 
 - [Indigo Actions](#indigo-actions)
   - [Update Touch Portal Custom State - Boolean](#update-touch-portal-custom-state---boolean)
@@ -39,6 +39,9 @@ color value for a multi-colored light.
   Custom State. 
 
 ##### Refresh Touch Portal Plugin States
+  To refresh all Plugin States, select this Indigo Action item. It will
+  cause the Touch Portal Plugin for Indigo to send the status of all
+  published items to Touch Portal.
 
 ## Touch Portal Actions
   Touch Portal Actions are a key component of making use of the Touch Portal 
@@ -48,54 +51,64 @@ color value for a multi-colored light.
 
 ##### Device - Turn On
   To create a button within Touch Portal to turn on an Indigo device, you 
-  would select the Touch Portal Action "Device - Turn On" action.
+  would select the Touch Portal Action "Device - Turn On" action. This action will
+  only work with devices that support on/off commands. For example, you would
+  use this command for a switch or relay, but not with a sensor.
 
 ##### Device - Turn Off
   To create a button within Touch Portal to turn off an Indigo device, you 
-  would select the Touch Portal Action "Device - Turn Off" action.
+  would select the Touch Portal Action "Device - Turn Off" action. This action will
+  only work with devices that support on/off commands. For example, you would
+  use this command for a switch or relay, but not with a sensor.
 
 ##### Device - Toggle
   To create a button within Touch Portal to toggle an Indigo device, you 
-  would select the Touch Portal Action "Device - Toggle" action.
+  would select the Touch Portal Action "Device - Toggle" action. This action will
+  only work with devices that support on/off commands. For example, you would
+  use this command for a switch or relay, but not with a sensor.
 
 ##### Device - Set Brightness
   To create a button within Touch Portal to set the brightness level of an Indigo device, you 
-  would select the Touch Portal Action "Device - Set Brightness" action.
+  would select the Touch Portal Action "Device - Set Brightness" action. This action will
+  only work with devices that support dimming.
 
 ##### Device - Brighten
   To create a button within Touch Portal to increase the brightness of an Indigo device, you 
-  would select the Touch Portal Action "Device - Brighten" action.
+  would select the Touch Portal Action "Device - Brighten" action. This action will
+  only work with devices that support dimming.
 
 ##### Device - Dim
   To create a button within Touch Portal to decrease the brightness of an Indigo device, you 
-  would select the Touch Portal Action "Device - Dim" action.
+  would select the Touch Portal Action "Device - Dim" action. This action will
+  only work with devices that support dimming.
 
 ##### Device - Set Colour
   To create a button within Touch Portal to set the colour of an Indigo device, you 
-  would select the Touch Portal Action "Action Group - Set Colour" action.
+  would select the Touch Portal Action "Action Group - Set Colour" action. This action will
+  only work with devices that support colour values.
 
 ##### Action Group - Run
   To create a button within Touch Portal to run an Indigo action, you 
   would select the Touch Portal Action "Action Group - Run" action.
 
 ##### Variable - Set Value
-To create a button within Touch Portal to set the value of an Indigo 
-variable, you would select the Touch Portal Action "Variable - Set 
-Value" action.
+  To create a button within Touch Portal to set the value of an Indigo 
+  variable, you would select the Touch Portal Action "Variable - Set 
+  Value" action.
 
 ##### Variable - Set True
-To create a button within Touch Portal to set the value of an Indigo 
-variable to True, you would select the Touch Portal Action 
-"Variable - Set True" action.
+  To create a button within Touch Portal to set the value of an Indigo 
+  variable to True, you would select the Touch Portal Action 
+  "Variable - Set True" action.
 
 ##### Variable - Set False
-To create a button within Touch Portal to set the value of an Indigo 
-variable to False, you would select the Touch Portal Action 
-"Variable - Set False" action.
+  To create a button within Touch Portal to set the value of an Indigo 
+  variable to False, you would select the Touch Portal Action 
+  "Variable - Set False" action.
 
 ##### Variable - Toggle
-To create a button within Touch Portal to toggle the value of an 
-Indigo variable between to values, you would select the Touch Portal 
-Action "Variable - Set False" action.
+  To create a button within Touch Portal to toggle the value of an 
+  Indigo variable between to values, you would select the Touch Portal 
+  Action "Variable - Toggle" action.
 
 See also [Touch Portal Events](https://github.com/autolog/TouchPortal/wiki/events).

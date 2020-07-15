@@ -25,7 +25,7 @@ we are going to toggle an Indigo Lamp Device.
    ignore it.
    
    For now, let's just give the button a title.  We can come back at any
-   time to adjust things like color and font styles. These things are 
+   time to adjust things like colour and font styles. These things are 
    obviously set in the right-hand pane.
 
 1. Define the Action:
