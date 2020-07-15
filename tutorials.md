@@ -2,8 +2,9 @@ These tutorials are not meant to take the place of the documentation
 available from [Touch Portal](https://www.touch-portal.com) and are 
 just to help you get started.
 
-[Creating a Touch Portal Toggle Button](#Creating_a_Touch_Portal_Toggle_Button)
-[Conditionally Changing the Look of a Button](#Conditionally_Changing_the_Look_of_a_Button)
+
+- [Creating a Touch Portal Toggle Button](#Creating_a_Touch_Portal_Toggle_Button)  
+- [Conditionally Changing the Look of a Button](#Conditionally_Changing_the_Look_of_a_Button)  
 
 ## Creating a Touch Portal Toggle Button
 
