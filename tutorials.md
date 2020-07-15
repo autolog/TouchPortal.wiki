@@ -19,7 +19,8 @@ we are going to toggle an Indigo Lamp Device.
 1. Format the Button:
    Define the look and feel of the button in the right-hand pane.
 
-   ***IMPORTANT!*** Touch Portal buttons *must* have a defined title in
+   <img style="float: left;" src="images/img_important.png"/><br>
+   Touch Portal buttons *must* have a defined title in
    order to be processed by TPD. If the button title is blank, TPD will
    ignore it.
    
