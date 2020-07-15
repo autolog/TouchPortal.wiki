@@ -34,7 +34,6 @@ we are going to toggle an Indigo Lamp Device.
    a label.
 
    ![Touch Portal Editor Tabs](images/img_touch_portal_functions.png)
-   
 
   ##### On Press Functions
   On Press functions define what will happen when your button is pressed.
@@ -102,5 +101,10 @@ turns on or when it turns off. For the first example, we'll select ON.
    select the colour(s) you want to display. For this example, we will
    use white for both colours.
   
+You can add as many events as you wish. In the following image, there
+is an additional event action to change the button state to ON.
+
+![Touch Portal EButton Change](images/img_touch_portal_event_button_change.png)
+
 To create a corresponding event for when the device is turned off, 
 create another event on this tab and repeat the steps for OFF.
