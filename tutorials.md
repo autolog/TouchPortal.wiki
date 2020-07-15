@@ -143,13 +143,13 @@ the dimming level of a lamp changes in Indigo.
 
 1. For this example, tick the "Change Title to" item and
    enter the text you want to display. For this example, we will
-   use a Touch Portal replacement value to display the current
+   use a Touch Portal dynamic text variable to display the current
    dimming level.
    
    The full text of the example is `Living Room Vase (${value:indigo_device_243868511_brightness})`
-   (there is a hard return between the words 'Room' and 'Vase').
+   (note that there is a hard return between the words 'Room' and 'Vase').
    
-   The Touch Portal replacement value is obtained by clicking the `+`
+   The Touch Portal dynamic text variable is obtained by clicking the `+`
    next to the "Change Title to" control.
    
    1. Click the `+` next to the control.
