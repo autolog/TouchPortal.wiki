@@ -72,6 +72,9 @@ at least one device in order to use the plugin.
   This list displays all of the items you have published to Touch Portal.
   Items are marked with an [a], [d], or [v] to designate whether it is an
   Action, Device or Variable.  Any new items that you have added within
-  the configuration dialog will also appear here. ***You must select 'Save'
+  the configuration dialog will also appear here. 
+  
+  <img style="float: left;" src="images/img_important.png"/><br>
+  ***You must select 'Save'
   to publish these new items, otherwise the changes will not be saved
   permanently.*** 

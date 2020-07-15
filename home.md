@@ -1,12 +1,11 @@
-<div align="center">
-<img src="images/img_wiki_plugin_title_image.png" >
-</div>
+<div align="center"><img src="images/img_wiki_plugin_title_image.png" alt="Touch Portal Plugin for Indigo Logo"></div>
 
-The Touch Portal Plugin for Indigo allows users to connect Indigo to the [Touch Portal](https://www.touch-portal.com) 
-software service. It provides a bridge that makes it possible to control 
-aspects of Indigo via Touch Portal pages. For example, with the plugin, you 
-can turn Indigo relay devices on and off by pressing a Touch Portal button.
+The Touch Portal Plugin for Indigo allows users to connect Indigo to the 
+[Touch Portal](https://www.touch-portal.com) software service. It 
+provides a bridge that makes it possible to control aspects of 
+Indigo via Touch Portal pages. For example, with the plugin, you can 
+turn Indigo relay devices on and off by pressing a Touch Portal button.
 
-<img style="float: left;" src="images/img_important.png"/><br>
+<img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
 Please note that the Touch Portal Plugin is currently in the 
 beta stage. It is likely that some functions of the plugin will change.
