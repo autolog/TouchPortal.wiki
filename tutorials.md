@@ -92,7 +92,9 @@ turns on or when it turns off. For the first example, we'll select ON.
 
 1. Click the "Wait for Timer" action.
 
-1. Set the timer to 100 milliseconds.
+1. Set the timer to 100 milliseconds. This forces TP to wait a beat to
+   give everything a chance to catch up (especially data transfer
+   between TP and Indigo.)
 
 1. Select the Visuals Actions Group in the left pane.
 
@@ -106,9 +108,57 @@ You can add as many events as you wish. In the following image, there
 is an additional event action to change the button state to ON and an
 additional change to the button visual that changes the button's title.
 
-![Touch Portal EButton Change](images/img_touch_portal_event_button_change.png)
+That's it! If everything has gone as planned, you should see an Event
+that looks something like this:
+
+![Touch Portal Button Change](images/img_touch_portal_event_button_change.png)
 
 To create a corresponding event for when the device is turned off, 
 create another event on this tab and repeat the steps for OFF.
 
 ## Adding Dynamic Text to a Button Title
+
+In this example, we're going to change the look of a button based on 
+external data. This example presumes the button has already been 
+created.  Here, we're going to change the look of the button when 
+the dimming level of a lamp changes in Indigo.
+
+1. Select the On Events tab.
+
+1. Select the Logic Actions Group in the left pane.
+
+1. Click the "When Plug-in State changes" action.
+
+1. Select the Touch Portal Plugin state associated with your
+   device.
+   
+1. Select the condition "does not change to".
+
+1. Enter a value that is not between 0-100 (a non-rational dimming
+   level)--here, we've chosen 999.
+   
+1. Select the Visuals Actions Group in the left pane.
+
+1. Click the "Change Button Visuals" action.
+
+1. For this example, tick the "Change Title to" item and
+   enter the text you want to display. For this example, we will
+   use a Touch Portal replacement value to display the current
+   dimming level.
+   
+   The full text of the example is `Living Room Vase (${value:indigo_device_243868511_brightness})`
+   (there is a hard return between the words 'Room' and 'Vase').
+   
+   The Touch Portal replacement value is obtained by clicking the `+`
+   next to the "Change Title to" control.
+   
+   1. Click the `+` next to the control.
+   
+   1. At the bottom of the list is a group called "ADD A PLUG-IN 
+   DYNAMIC TEXT VARIABLE". Select the appropriate value for your 
+   device. In this case, it's "Living Room - Vase BRIGHTNESS".
+   
+That's it! If everything has gone as planned, you should see an
+Event that looks something like this:
+
+![Touch Portal Button Change](images/img_touch_portal_event_plugin_state_changes.png)
