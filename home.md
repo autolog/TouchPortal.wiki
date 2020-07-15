@@ -1,4 +1,4 @@
-<div align="center"><img src="images/img_wiki_plugin_title_image.png" alt="Touch Portal Plugin for Indigo Logo"></div>
+<div align="center"><img src="images/img_wiki_plugin_title_image.png" alt="Touch Portal Plugin for Indigo Logo"></div>  
 
 The Touch Portal Plugin for Indigo allows users to connect Indigo to the 
 [Touch Portal](https://www.touch-portal.com) software service. It 
