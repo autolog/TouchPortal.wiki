@@ -5,6 +5,7 @@ just to help you get started.
 
 - [Creating a Touch Portal Toggle Button](#Creating_a_Touch_Portal_Toggle_Button)  
 - [Conditionally Changing the Look of a Button](#Conditionally_Changing_the_Look_of_a_Button)  
+- [Adding Dynamic Text to a Button Title](#Adding_Dynamic_Text_to_a_Button_Title)  
 
 ## Creating a Touch Portal Toggle Button
 
@@ -102,9 +103,12 @@ turns on or when it turns off. For the first example, we'll select ON.
    use white for both colours.
   
 You can add as many events as you wish. In the following image, there
-is an additional event action to change the button state to ON.
+is an additional event action to change the button state to ON and an
+additional change to the button visual that changes the button's title.
 
 ![Touch Portal EButton Change](images/img_touch_portal_event_button_change.png)
 
 To create a corresponding event for when the device is turned off, 
 create another event on this tab and repeat the steps for OFF.
+
+## Adding Dynamic Text to a Button Title
