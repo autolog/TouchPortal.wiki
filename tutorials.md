@@ -2,6 +2,10 @@ These tutorials are not meant to take the place of the documentation
 available from [Touch Portal](https://www.touch-portal.com) and are 
 just to help you get started.
 
+<img style="float: left;" src="images/img_important.png"/><br>
+You may find that the changes you make in Touch Portal Desktop (TPD) don't 
+immediately show up on Touch Portal Mobile (TPM) pages. When this condition happens,
+you can usually correct this by pressing the refresh button on TPM.
 
 - [Creating a Touch Portal Toggle Button](#creating-a-Touch-Portal-Toggle-Button)  
 - [Conditionally Changing the Look of a Button](#conditionally-changing-the-look-of-a-button)  
@@ -60,11 +64,11 @@ we are going to toggle an Indigo Lamp Device.
   for more details about Touch Portal actions.
   
 1. Sync Your changes:
-   In Touch Portal Mobile, click the refresh icon to download the 
+   In TPM, click the refresh icon to download the 
    latest pages.
    
 That's it!  If everything has gone as planned, you should now be able
-to see your new button in Touch Portal Mobile. When you press the button,
+to see your new button in TPM. When you press the button,
 it should turn the lamp on. Press it again and the lamp should go off.
 
 You can also add On Event functions and On Hold functions.
