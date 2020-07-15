@@ -2,10 +2,12 @@ These tutorials are not meant to take the place of the documentation
 available from [Touch Portal](https://www.touch-portal.com) and are 
 just to help you get started.
 
-First, you need to decide what you want your button to do. For this example,
-we are going to toggle an Indigo Lamp Device.
+[Creating a Touch Portal Toggle Button](#Creating a Touch Portal Toggle Button)
 
 ## Creating a Touch Portal Toggle Button
+
+First, you need to decide what you want your button to do. For this example,
+we are going to toggle an Indigo Lamp Device.
 
 1. Place the Button:
    Within the Touch Portal Desktop (TPD) software, click the window where
@@ -32,7 +34,7 @@ we are going to toggle an Indigo Lamp Device.
    ![Touch Portal Editor Tabs](images/img_touch_portal_functions.png)
    
 
-##### On Press Functions
+  ##### On Press Functions
   On Press functions define what will happen when your button is pressed.
   
   For this example, when the button is pressed, we want the associated
@@ -43,7 +45,7 @@ we are going to toggle an Indigo Lamp Device.
   [installation](https://github.com/autolog/TouchPortal/wiki/installation) 
   instructions and then come back here.)  Within the Indigo tree, find
   the Action labelled "Device Toggle". Then, after making sure that the
-  On Press tab is active, double-click the device toggle action and it will
+  On Press tab is active, click the device toggle action and it will
   be added to the On Press tab. The action will look something like
   this:
   
@@ -63,3 +65,40 @@ to see your new button in Touch Portal Mobile. When you press the button,
 it should turn the lamp on. Press it again and the lamp should go off.
 
 You can also add On Event functions and On Hold functions.
+
+## Conditionally Changing the Look of a Button
+
+In this example, we're going to change the look of a button based on 
+an external event. This example presumes the button has already been 
+created.  Here, we're going to change the look of the button when a
+device is turned on in Indigo--without any direct action being performed in 
+Touch Portal.
+
+1. Select the On Events Tab.
+
+1. Select the Indigo Actions Group in the left pane.
+
+1. click the corresponding event for your device (if it's not
+listed, you'll need to publish the device in the Touch Portal Handler device
+in Indigo.) It will be named something like "When [your device name] ON/OFF
+Changes to".
+
+1. Select whether you want the event to fire when the subject device 
+turns on or when it turns off. For the first example, we'll select ON.
+
+1. Select the Logic Actions Group in the left pane.
+
+1. Click the "Wait for Timer" action.
+
+1. Set the timer to 100 milliseconds.
+
+1. Select the Visuals Actions Group in the left pane.
+
+1. Click the "Change Button Visuals" action.
+
+1. For this example, tick the "Change background color to" item and
+   select the colour(s) you want to display. For this example, we will
+   use white for both colours.
+  
+To create a corresponding event for when the device is turned off, 
+create another event on this tab and repeat the steps for OFF.
