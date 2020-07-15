@@ -3,9 +3,9 @@ available from [Touch Portal](https://www.touch-portal.com) and are
 just to help you get started.
 
 
-- [Creating a Touch Portal Toggle Button](#Creating_a_Touch_Portal_Toggle_Button)  
-- [Conditionally Changing the Look of a Button](#Conditionally_Changing_the_Look_of_a_Button)  
-- [Adding Dynamic Text to a Button Title](#Adding_Dynamic_Text_to_a_Button_Title)  
+- [Creating a Touch Portal Toggle Button](#creating-a-Touch-Portal-Toggle-Button)  
+- [Conditionally Changing the Look of a Button](#conditionally-changing-the-look-of-a-button)  
+- [Adding Dynamic Text to a Button Title](#adding-dynamic-text-to-a-button-title)  
 
 ## Creating a Touch Portal Toggle Button
 
