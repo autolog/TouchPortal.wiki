@@ -3,7 +3,7 @@ you can do within the software. Below you will find descriptions of the most
 common versions of both. One important thing to understand as you read on is
 that there are two types of state values in Touch Portal--custom states and 
 plugin states. Custom states are those states that you create through the 
-Touch Portal Desktop (TPD) software. Touch Portal plugin states are states 
+Touch Portal Desktop (TPD) software. Touch Portal Plugin states are states 
 that are created by the Touch Portal Plugin for Indigo. These states are used
 by the plugin to track things like the on/off state of Indigo devices or the
 color value for a multi-colored light.

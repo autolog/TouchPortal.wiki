@@ -34,7 +34,7 @@ simulate a keypress combination to activate a software function.
   as criteria for logic embedded in Touch Portal buttons. These states are
   available globally within Touch Portal and each one's name must be
   unique. Users can also update the values of custom states from within
-  Indigo by using a Touch Portal plugin Action.
+  Indigo by using a Touch Portal Plugin Action.
 
 ##### Plugin States
   Touch Portal also supports plugin states. These are states unique to
