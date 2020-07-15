@@ -1,4 +1,5 @@
-There is currently only one type of Touch Portal device for Indigo. The device 
+There is currently only one type of Touch Portal device for Indigo. The 
+Touch Portal Desktop device 
 is the conduit between Indigo and the Touch Portal software, so you must create 
 at least one device in order to use the plugin.
 

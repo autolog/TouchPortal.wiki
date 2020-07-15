@@ -55,7 +55,7 @@ we are going to toggle an Indigo Lamp Device.
   
   Select the device you would like to toggle. If the device is not
   listed here, you'll need to add it to the list of published devices
-  in the Indigo Touch Portal Handler device. See [actions](https://github.com/autolog/TouchPortal/wiki/actions) 
+  in the Indigo Touch Portal Desktop device. See [actions](https://github.com/autolog/TouchPortal/wiki/actions) 
   for more details about Touch Portal actions.
   
 1. Sync Your changes:
@@ -81,7 +81,7 @@ Touch Portal.
 1. Select the Indigo Actions Group in the left pane.
 
 1. click the corresponding event for your device (if it's not
-listed, you'll need to publish the device in the Touch Portal Handler device
+listed, you'll need to publish the device in the Touch Portal Desktop device
 in Indigo.) It will be named something like "When [your device name] ON/OFF
 Changes to".
 

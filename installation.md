@@ -16,9 +16,9 @@ for communication and control. This plugin is created automatically.
 1. ***Touch Portal Plugin for Indigo*** - this is the plugin available from the 
 Indigo Plugin Store.
 
-1. ***Touch Portal Handler Device*** - this is the main device within
+1. ***Touch Portal Desktop Device*** - this is the main device within
 Indigo that provides communication between Indigo and the Touch Portal
-software.  ***At least one Touch Portal Handler Device is required.***
+software.  ***At least one Touch Portal Desktop Device is required.***
 
 **Note: the Touch Portal plugin requires Indigo version 7.x.**
 
@@ -69,7 +69,7 @@ couple different actions.
      exit and relaunch Touch Portal for the changes to take effect.
 
 To see if you have all elements of the system updated, you can check
-the version column for your Touch Portal Handler device. If the Indigo
+the version column for your Touch Portal Desktop device. If the Indigo
 plugin and the Touch Portal plugin are out of sync, the version value
 will look like this: `61-60` and if the two versions are aligned, it 
 will look like this: `61`.  There are also helpful messages printed to
