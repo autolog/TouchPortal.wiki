@@ -167,3 +167,5 @@ That's it! If everything has gone as planned, you should see an
 Event that looks something like this:
 
 ![Touch Portal Button Change](images/img_touch_portal_event_plugin_state_changes.png)
+
+[video](movies/Indigo%20Device%20Turn%20On.mov)
