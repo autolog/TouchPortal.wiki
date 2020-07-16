@@ -1,3 +1,3 @@
-The Touch Portal Plugin for Indigo can be found at:
+The Touch Portal Plugin for Indigo forum can be found here:
 
-https://forums.indigodomo.com/viewforum.php?f=343 
+[Touch Portal Plugin Forum](https://forums.indigodomo.com/viewforum.php?f=343) 
