@@ -39,7 +39,7 @@ we are going to toggle an Indigo Lamp Device.
    required unless you don't want the button to do anything--like act as
    a label.
 
-   ![Touch Portal Editor Tabs](images/img_touch_portal_functions.png)
+   ![Touch Portal Editor Tabs](images/img_touch_portal_functions.png)  
 
    ##### On Press Functions
    On Press functions define what will happen when your button is pressed.
