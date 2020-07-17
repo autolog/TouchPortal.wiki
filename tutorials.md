@@ -10,6 +10,7 @@ you can usually correct this by pressing the refresh button on TPM.
 - [Creating a Touch Portal Toggle Button](#creating-a-Touch-Portal-Toggle-Button)  
 - [Conditionally Changing the Look of a Button](#conditionally-changing-the-look-of-a-button)  
 - [Adding Dynamic Text to a Button Title](#adding-dynamic-text-to-a-button-title)  
+- [Videos](#videos)  
 
 ## Creating a Touch Portal Toggle Button
 
@@ -168,4 +169,5 @@ Event that looks something like this:
 
 ![Touch Portal Button Change](images/img_touch_portal_event_plugin_state_changes.png)
 
-[video](movies/Indigo%20Device%20Turn%20On.mov)
+## Videos
+- [Add Button](movies/Indigo%20Device%20Turn%20On.mov)(Download movie file to view)
