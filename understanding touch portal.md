@@ -45,3 +45,6 @@ simulate a keypress combination to activate a software function.
 
 See [tutorials](https://github.com/autolog/TouchPortal/wiki/tutorials) 
 for some examples to get you started.
+
+##### Plugin Framework
+![Plugin Framework](images/img_plugin_framework.png)
