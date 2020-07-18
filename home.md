@@ -1,3 +1,5 @@
+[//]: #  "Inline comment format"
+
 [//]: #  "Note that GitHub Wikis will not support custom CSS, so we need to use the deprecated align tag"
 <div align="center"><img src="images/img_wiki_plugin_title_image.png" alt="Touch Portal Plugin for Indigo Logo"></div>  
 

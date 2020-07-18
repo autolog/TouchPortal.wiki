@@ -1,1 +1,2 @@
-TODO: Update TPD images that do not reflect the latest colour palette.
+TODO: Video tutorials
+TODO: Redo images that show all things in Indigo category
