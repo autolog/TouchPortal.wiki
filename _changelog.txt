@@ -1,3 +1,4 @@
 TODO: Video tutorials
 TODO: Redo images that show all things in Indigo category
 TODO: Redo any images that show the old color scheme.
+TODO: Redo images of plugin elements that have changed.

@@ -15,3 +15,4 @@
 [triggers](https://github.com/autolog/TouchPortal/wiki/triggers)  
 [tutorials](https://github.com/autolog/TouchPortal/wiki/tutorials)  
 [understanding touch portal](https://github.com/autolog/TouchPortal/wiki/understanding_touch_portal)  
+[variables](https://github.com/autolog/TouchPortal/wiki/variables)  
