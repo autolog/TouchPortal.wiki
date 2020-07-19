@@ -5,11 +5,6 @@ at least one device in order to use the plugin.
 
 ![device configuration dialog](images/img_device_configuration_dialog.png)
 
-##### Host IP
-  This is the IP of the host machine running the Touch Portal Desktop (TPD) software.  
-  If Touch Portal and Indigo are installed on the same machine, this value 
-  should be 127.0.0.1
-
 ##### Auto-Connect
   If enabled, the plugin will attempt to automatically connect to the Touch Portal
   Host.
@@ -48,7 +43,7 @@ at least one device in order to use the plugin.
   Indigo name for the item.
   
   <img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
-  ***It is *highly* recommended that you use a custom Item Name in publishing
+  ***It is highly recommended that you use a custom Item Name in publishing
   an Indigo object. This makes it much simpler on you if you decide to change
   the name of the item later in the Indigo UI.***
 
