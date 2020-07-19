@@ -33,7 +33,7 @@ couple different actions.
   See also [Upgrading](#Upgrading) below.
   
 ##### Download and Install the Touch Portal Desktop Software
-  You can download Touch Portal [here](https://www.touch-portal.com).
+  You can download Touch Portal [here](https://www.touch-portal.com).  
   <img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
   ***You must install the Touch Portal Desktop software on the same machine
   running your Indigo server. This is necessary in order for the plugin
