@@ -1,7 +1,7 @@
-There are elements within Touch Portal called 'Events' that can 
-cause things to happen when something happens. You use these in 
+Both Indigo and Touch Portal use the term 'Events'. Touch Portal Events can 
+cause things to happen when something else happens. You use Events in 
 the Touch Portal Desktop (TPD) software for individual buttons and 
-build them on the Events tab. These are not to be confused with Indigo
+build them on the Events tab. Indigo uses the term to refer to 
 Events used in Indigo Triggers.
 
 ![Touch Portal Plugin Actions](images/img_touch_portal_plugin_actions.png)

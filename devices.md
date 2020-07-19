@@ -46,6 +46,11 @@ at least one device in order to use the plugin.
 ##### Item Name (optional)
   Choose a unique name for the new item. Leave it empty to use the 
   Indigo name for the item.
+  
+  <img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
+  It is *highly* recommended that you use a custom Item Name in publishing
+  an Indigo object. This makes it much simpler on you if you decide to change
+  the name of the item later in the Indigo UI.
 
 ##### Indigo Item to Connect
   This control allows you to select among Indigo Devices, Actions, or
