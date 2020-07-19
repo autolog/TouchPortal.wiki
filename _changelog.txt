@@ -2,3 +2,6 @@ TODO: Video tutorials
 TODO: Redo images that show all things in Indigo category
 TODO: Redo any images that show the old color scheme.
 TODO: Redo images of plugin elements that have changed.
+TODO: Test Jon has cloned it OK ;)
+
+2020-07-19 - Removed Socket Timeout in devices as now set internally

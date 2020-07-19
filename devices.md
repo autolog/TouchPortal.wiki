@@ -14,17 +14,6 @@ at least one device in order to use the plugin.
   If enabled, the plugin will attempt to automatically connect to the Touch Portal
   Host.
 
-##### Socket Timeout
-  The amount of time (in seconds) that the plugin will wait for data to be received from Touch Portal
-  until it times out to check whether there is a message to send to Touch Portal. 
-  Having checked, if there is data to send it will send it and either case try and read data again. This is repeated
-  until empty data is received which signifies the connection to Touch Portal has been lost. 
-
-  Typically the Socket Timeout value should be 1-2 seconds otherwise if the plugin wants to send an update to Touch Portal
-  and the timeout is longer, the delay will become apparent to the user.
-
-  In the initial proof-of-concept the timeout can be longer as no updates are being sent to Touch Portal.
-
 ##### Time Between Socket Retries
   The amount of time (in seconds) that the plugin will wait before trying to re-establish a connection
   communication with the Touch Portal Host once communication has been lost.
