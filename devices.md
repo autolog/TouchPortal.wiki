@@ -5,6 +5,11 @@ at least one device in order to use the plugin.
 
 ![device configuration dialog](images/img_device_configuration_dialog.png)
 
+##### Touch Portal Folder Location
+  This field should contain the full path to the location where
+  the Touch Portal Desktop software saves its files. On Mac, this typically
+  defaults to the Documents folder of the active user.
+
 ##### Auto-Connect
   If enabled, the plugin will attempt to automatically connect to the Touch Portal
   Host.
