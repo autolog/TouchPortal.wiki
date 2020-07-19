@@ -38,7 +38,7 @@ couple different actions.
   ***You must install the Touch Portal Desktop software on the same machine
   running your Indigo server. This is necessary in order for the plugin
   to function properly. It creates a Touch Portal Desktop plugin 
-  automatically.
+  automatically.***
 
 ##### Download and Install the Touch Portal Mobile Client Software
   You can download the Touch Portal client from either the Apple or 
