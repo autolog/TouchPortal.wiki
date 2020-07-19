@@ -22,8 +22,7 @@ software.  ***At least one TPD Device is required.***
 
 **Note: the Touch Portal Plugin requires Indigo version 7.x.**
 
-## Installation
-
+## Installation  
 In order to use the Touch Portal Plugin for Indigo, you need to take a 
 couple different actions.
 
