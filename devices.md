@@ -75,7 +75,7 @@ at least one device in order to use the plugin.
 
 ##### Published Items
   This list displays all of the items you have published to Touch Portal.
-  Items are marked with an [a], [d], or [v] to designate whether it is an
+  Items are marked with an [a], [d], or [v] to designate whether it's an
   Action, Device or Variable.  Any new items that you have added within
   the configuration dialog will also appear here. 
   

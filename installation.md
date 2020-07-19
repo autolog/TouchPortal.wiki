@@ -1,4 +1,4 @@
-It is important to understand the structure of how the Touch Portal Plugin works
+It's important to understand the structure of how the Touch Portal Plugin works
 with the Touch Portal ecosystem.  There are six elements required.
 
 1. ***Touch Portal Desktop (or TPD)*** - This is software that is installed on a 
