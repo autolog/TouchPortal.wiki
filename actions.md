@@ -8,6 +8,12 @@ that are created by the Touch Portal Plugin for Indigo. These states are used
 by the plugin to track things like the on/off state of Indigo devices or the
 colour value for a multi-coloured light.
 
+<img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
+When TP is first started (or restarted) everything should be up to date. 
+Otherwise, it’s always good practice to refresh lists of actions, devices and 
+variables when creating new TP controls (if a refresh option is not displayed,
+the list should always be up to date).
+
 - [Indigo Actions](#indigo-actions)
   - [Update Touch Portal Custom State - Boolean](#update-touch-portal-custom-state---boolean)
   - [Update Touch Portal Custom State - Text](#update-touch-portal-custom-state---text)
