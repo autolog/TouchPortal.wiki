@@ -170,5 +170,4 @@ Event that looks something like this:
 ![Touch Portal Button Change](images/img_touch_portal_event_plugin_state_changes.png)
 
 ## Videos
-Clicking on each link will launch the video in YouTube.
-- [Add Button](https://youtu.be/poqZuC3L_Qk)
+- Coming Soon.

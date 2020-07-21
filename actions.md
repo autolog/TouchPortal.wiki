@@ -32,6 +32,9 @@ variables when creating new TP controls.
   - [Variable Toggle](#variable---toggle)
   
 ## Indigo Actions
+
+![Indigo Plugin Actions](images/img_indigo_touch_portal_actions.png)
+
 ##### Update Touch Portal Custom State - Boolean
   To update a Touch Portal Custom State with a boolean value, select this Indigo
   Action item. To properly configure the device, select the Touch Portal Custom

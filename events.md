@@ -7,10 +7,9 @@ Events used in Indigo Triggers.
 <img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
 When TP is first started (or restarted) everything should be up to date. 
 Otherwise, it’s always good practice to refresh lists of actions, devices and 
-variables when creating new TP controls (if a refresh option is not displayed,
-the list should always be up to date).
+variables when creating new TP controls.
 
-![Touch Portal Plugin Actions](images/img_touch_portal_plugin_actions.png)
+![Touch Portal Plugin Actions](images/img_touch_portal_devices.png)
 
 The image above shows three events that could be triggered by the 
 change of condition of different Indigo Devices. For example, 
