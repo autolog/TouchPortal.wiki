@@ -10,7 +10,7 @@ or Android device.
 1. ***Touch Portal Pro Upgrade*** - In order to use the Indigo plugin system,
 a Touch Portal Pro licence is required.
 
-1. ***Indigo Plugin for Touch Portal*** - There is a plugin for TPD that is required
+1. ***Touch Portal Plugin for Indigo*** - There is a plugin for TPD that is required
 for communication and control. This plugin is created automatically.
 
 1. ***Touch Portal Plugin for Indigo*** - this is the plugin available from the 
@@ -66,8 +66,7 @@ couple different actions.
   1. Install the update in Indigo as normal. You may need direct access
      to the server machine.
   1. Exit and relaunch the TPD software.  This is required
-     in order to load the newest version of the Indigo Plugin for Touch
-     Portal. 
+     in order to load the newest version of the Touch Portal Plugin for Indigo. 
      
      <img style="float: left;" src="images/img_important.png"/><br>
      Simply stopping and restarting the Indigo
