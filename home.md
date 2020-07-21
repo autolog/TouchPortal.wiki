@@ -13,5 +13,4 @@ turn Indigo relay devices on and off by pressing a Touch Portal button.
 Please note that the Touch Portal Plugin is currently in  
 beta. It's likely that some functions of the plugin will change.
 
-Will be somewhat broken until we have a release: 
 # ![Release](https://img.shields.io/github/release/autolog/TouchPortal.svg) ![indigo-version](https://img.shields.io/badge/Indigo-7.x+-blueviolet.svg) ![indigo-version](https://img.shields.io/badge/Python-2.7-darkgreen.svg)
