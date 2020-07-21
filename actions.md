@@ -11,8 +11,7 @@ colour value for a multi-coloured light.
 <img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
 When TP is first started (or restarted) everything should be up to date. 
 Otherwise, it’s always good practice to refresh lists of actions, devices and 
-variables when creating new TP controls (if a refresh option is not displayed,
-the list should always be up to date).
+variables when creating new TP controls.
 
 - [Indigo Actions](#indigo-actions)
   - [Update Touch Portal Custom State - Boolean](#update-touch-portal-custom-state---boolean)
@@ -53,7 +52,7 @@ the list should always be up to date).
   Touch Portal Actions are a key component of making use of the Touch Portal 
   software to control Indigo.
 
-![Touch Portal Plugin Actions](images/img_touch_portal_plugin_actions.png)
+![Touch Portal Plugin Devices](images/img_touch_portal_devices.png)
 
 ##### Device - Turn On
   To create a button within Touch Portal to turn on an Indigo device, you 
@@ -93,9 +92,13 @@ the list should always be up to date).
   would select the Touch Portal Action "Action Group - Set Colour" action. This action will
   only work with devices that support colour values.
 
+![Touch Portal Plugin Actions](images/img_touch_portal_action_groups.png)
+
 ##### Action Group - Run
   To create a button within Touch Portal to run an Indigo action, you 
   would select the Touch Portal Action "Action Group - Run" action.
+
+![Touch Portal Plugin Variables](images/img_touch_portal_variables.png)
 
 ##### Variable - Set Value
   To create a button within Touch Portal to set the value of an Indigo 
