@@ -12,7 +12,7 @@
 #### My Touch Portal button logic is no longer working. What gives?
   From time to time, the code behind various actions and events changes
   to provide for greater functionality or to fix a bug. Unfortunately,
-  Touch Portal is unable to update existing logic with the new featuers
+  Touch Portal is unable to update existing logic with the new features
   and fixes.
   
   Every effort will be made to avoid making changes that will break 
