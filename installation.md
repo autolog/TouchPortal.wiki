@@ -1,20 +1,21 @@
-It's important to understand the structure of how the Touch Portal Plugin works
-with the Touch Portal ecosystem.  There are six elements required.
+It's important to understand the structure of how the Touch Portal Plugin 
+works with the Touch Portal ecosystem.  There are six elements required.
 
-1. ***Touch Portal Desktop (or TPD)*** - This is software that is installed on a 
-desktop/laptop machine.
+1. ***Touch Portal Desktop (or TPD)*** - This is software that is installed 
+on a desktop/laptop machine.
 
-1. ***Touch Portal Mobile (or TPM)*** - This is software that is installed on an iOS
-or Android device.
+1. ***Touch Portal Mobile (or TPM)*** - This is software that is installed 
+on an iOSor Android device.
 
-1. ***Touch Portal Pro Upgrade*** - In order to use the Indigo plugin system,
-a Touch Portal Pro licence is required.
+1. ***Touch Portal Pro Upgrade*** - In order to use the Indigo plugin 
+system,a Touch Portal Pro licence is required.
 
-1. ***Indigo Plugin for Touch Portal*** - There is a plugin for TPD that is required
-for communication and control. This plugin is created automatically.
+1. ***Indigo Plugin for Touch Portal*** - There is a plugin for TPD that 
+is required for communication and control. This plugin is created 
+automatically.
 
-1. ***Touch Portal Plugin for Indigo*** - this is the plugin available from the 
-Indigo Plugin Store.
+1. ***Touch Portal Plugin for Indigo*** - this is the plugin available 
+from the Indigo Plugin Store.
 
 1. ***Touch Portal Desktop Device*** - this is the main device within
 Indigo that provides communication between Indigo and the Touch Portal
@@ -66,7 +67,8 @@ couple different actions.
   1. Install the update in Indigo as normal. You may need direct access
      to the server machine.
   1. Exit and relaunch the TPD software.  This is required
-     in order to load the newest version of the Touch Portal Plugin for Indigo. 
+     in order to load the newest version of the Touch Portal Plugin for 
+     Indigo. 
      
      <img style="float: left;" src="images/img_important.png"/><br>
      Simply stopping and restarting the Indigo
@@ -74,8 +76,8 @@ couple different actions.
      exit and relaunch Touch Portal for the changes to take effect.
 
 To see if you have all elements of the system updated, you can check
-the version column for your TPD device. If the Indigo
-plugin and the Touch Portal Plugin are out of sync, the version value
-will look like this: `61-60` and if the two versions are aligned, it 
-will look like this: `61`.  There are also helpful messages printed to
-the Indigo Events log to alert you when the versions are out of sync.
+the version column for your TPD device. If the Indigo and Touch Portal
+Plugins are out of sync, the version value will look like this: `61-60` 
+and if the two versions are aligned, it will look like this: `61`.  
+There are also helpful messages printed to the Indigo Events log to 
+alert you when the versions are out of sync.
