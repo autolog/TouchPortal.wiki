@@ -5,6 +5,12 @@ at least one device in order to use the plugin.
 
 ![device configuration dialog](images/img_device_configuration_dialog.png)
 
+##### Host IP  
+  The Host IP value is set by the plugin and is locked to prevent it
+  from being changed. Touch Portal Desktop must be installed on the same 
+  machine running the Indigo Server, and 127.0.0.1 ("localhost") is a 
+  reference to the machine itself and is a loopback. 
+
 ##### Touch Portal Folder Location
   This field should contain the full path to the location where
   the Touch Portal Desktop software saves its files. On Mac, this typically
