@@ -25,6 +25,13 @@ Events related to a specific Indigo device are created by the plugin. There
 are also many other events available in Touch Portal and more are being
 added all the time.
 
+  <img style="float: left;" src="images/img_important.png" alt="Important!"/><br>
+  When you add (publish) a new item -- like an Indigo device for example --
+  you may need to refresh lists of devices in Touch Portal in order to get
+  them to appear. However, in order to see the new device Action in the Touch 
+  Portal UI (see image above) you will need to reload Touch Portal. 
+  Unfortunately, we aren't able to code around this requirement.
+
 See also [Touch Portal Actions](https://github.com/autolog/TouchPortal/wiki/actions).
 
 ##### Indigo Events
