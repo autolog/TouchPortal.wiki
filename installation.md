@@ -62,7 +62,7 @@ couple of extra steps in order for the plugin to function properly.
   other steps). This ensures that TPD has loaded the most recent version
   of the Indigo plugin.***
 
-##### Upgrading
+## Upgrading
   When installing an update to the Touch Portal Plugin for Indigo (or 
   installing it for the first time), you need to take a few additional 
   steps than you may be accustomed to. When upgrading, it's best to do
