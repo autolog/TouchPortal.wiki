@@ -71,9 +71,12 @@ couple of extra steps in order for the plugin to function properly.
      from the [Indigo Plugin Store](https://www.indigodomo.com/pluginstore/).
   1. Install the update in Indigo as normal. You may need direct access
      to the server machine.
-  1. Exit and relaunch the TPD software.  This is required
+  1. Optional: stop the plugin in Touch Portal Desktop `Settings` --> 
+     `Plug-ins` --> `Indigo Domotics Plugin` --> `Stop`.
+  1. Exit and relaunch the TPD software. This is required
      in order to load the newest version of the Touch Portal Plugin for 
-     Indigo. 
+     Indigo. If you stopped the plugin before restarting TPD, you may
+     be asked again if you would like to trust the plugin.
      
  <img style="float: left;" src="images/img_important.png"/><br>
  Simply stopping and restarting the Indigo
